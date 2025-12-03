@@ -1,0 +1,4 @@
+# This project uses the standard library `tkinter`.
+# No external dependencies are required.
+# To run: python -m src.main
+
